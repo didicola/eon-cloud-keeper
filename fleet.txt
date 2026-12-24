@@ -44,7 +44,6 @@ eon-e2b-alternative
 eon-earth-gate
 eon-edge-ai
 eon-edge-brain
-eon-edge-cache
 eon-edge-orchestrator
 eon-edge-services
 eon-fleet-hub
